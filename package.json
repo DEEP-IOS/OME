@@ -1,0 +1,38 @@
+{
+  "name": "ome-openclaw-memory-engine",
+  "version": "1.1.0",
+  "description": "OpenClaw Memory Engine - Persistent memory plugin for AI agents",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test tests/**/*.test.js",
+    "test:watch": "node --test --watch tests/**/*.test.js",
+    "validate": "node validate.js"
+  },
+  "keywords": [
+    "openclaw",
+    "memory",
+    "checkpoint",
+    "agent",
+    "sqlite",
+    "persistent-memory",
+    "multi-agent"
+  ],
+  "author": "DEEP-IOS",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DEEP-IOS/ome.git"
+  },
+  "homepage": "https://github.com/DEEP-IOS/ome#readme",
+  "bugs": {
+    "url": "https://github.com/DEEP-IOS/ome/issues"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "dependencies": {},
+  "peerDependencies": {
+    "openclaw": ">=2026.2.0"
+  }
+}

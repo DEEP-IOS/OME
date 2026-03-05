@@ -1,0 +1,27 @@
+{
+  "id": "ome",
+  "name": "OpenClaw Memory Engine",
+  "description": "Persistent memory engine: cross-session checkpoints, multi-agent shared memory, date-based recall",
+  "version": "1.1.0",
+  "kind": "memory",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "dbPath": {
+        "type": "string",
+        "description": "Path to the SQLite database file"
+      },
+      "maxPrependTokens": {
+        "type": "number",
+        "description": "Max approximate tokens for prependContext injection",
+        "default": 2000
+      },
+      "checkpointOnToolCall": {
+        "type": "boolean",
+        "description": "Whether to checkpoint after file-modifying tool calls",
+        "default": true
+      }
+    }
+  }
+}
